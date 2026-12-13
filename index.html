@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seng's Martial Arts: three website options</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="current/images/logo.jpg">
+<style>
+:root{--ink:#16130f;--mute:#6b645c;--line:#e7e1d9;--bg:#faf8f5;--card:#fff;--accent:#c2410c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Inter,sans-serif}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+header{padding:56px 0 28px;display:flex;gap:18px;align-items:center}
+header img{width:64px;height:64px;border-radius:50%;flex:none}
+header p{margin:0;color:var(--mute);font-size:14px}
+h1{font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 16px;max-width:18ch}
+.lede{font-size:19px;color:var(--mute);max-width:60ch;margin:0}
+.steps{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:36px 0 8px;font-size:14px;color:var(--mute)}
+.steps b{color:var(--ink);font-weight:600}
+.steps i{font-style:normal;opacity:.5}
+.opt{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;padding:48px 0;border-top:1px solid var(--line)}
+.opt:first-of-type{border-top:0}
+@media(max-width:860px){.opt{grid-template-columns:1fr;gap:22px}}
+.shot{display:block;border-radius:10px;overflow:hidden;border:1px solid var(--line);box-shadow:0 12px 36px rgba(22,19,15,.10);transition:transform .2s}
+.shot:hover{transform:translateY(-3px)}
+.shot img{display:block;width:100%;height:auto}
+.num{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 10px}
+h2{font-size:30px;line-height:1.1;letter-spacing:-.01em;margin:0 0 12px}
+.opt p{margin:0 0 14px;color:var(--mute)}
+.opt ul{margin:0 0 22px;padding-left:18px;color:var(--mute)}
+.opt li{margin:4px 0}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:12px 20px;border-radius:999px}
+.btn:hover{background:#000}
+.sub{display:inline-block;margin-left:14px;font-size:14px;color:var(--mute)}
+.all{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:32px;margin:24px 0 64px}
+.all h2{font-size:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:22px;margin-top:18px}
+.grid b{display:block;margin-bottom:4px}
+.grid span{color:var(--mute);font-size:15px}
+footer{padding:0 0 48px;color:var(--mute);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="current/images/logo.jpg" alt="Seng's Martial Arts School crest" width="64" height="64"><p>Prepared for Chad Seng · Seng's Martial Arts School, Kingsville</p></header>
+  <h1>Seng's should be easier to find online.</h1>
+  <p class="lede">I was in class yesterday, got curious and Googled the gym. I hit a few different redirects, the site scores low for search, and when I asked AI about Seng's the answers were mixed.</p>
+  <p class="lede" style="margin-top:14px;color:var(--ink)">So here's a quick, lightweight idea to make the school easier to find. Start with the fix, then see how far the look can go.</p>
+  <div class="steps"><b>1. Your site, easier to find</b><i>→</i><b>2. A classic MMA gym look</b><i>→</i><b>3. A bold, Nike-style look</b></div>
+
+  <section class="opt" aria-labelledby="o1">
+    <a class="shot" href="current/index.html"><img src="shots/current.jpg" alt="Option 1: the current Seng's homepage design" width="1280" height="800"></a>
+    <div>
+      <p class="num">Option 1</p>
+      <h2 id="o1">Your site, made easier to find</h2>
+      <p>Same design, photos and words you have now. The changes are mostly behind the scenes, so Google and AI assistants like ChatGPT can find the school and get its details right.</p>
+      <ul><li>New pages for kids classes and Ape Jiu Jitsu</li><li>Class times, ages, coaches and reviews written in a way search engines understand</li><li>"Class full? Join the waitlist" next to each kids class</li></ul>
+      <a class="btn" href="current/index.html">Open option 1 →</a><a class="sub" href="https://sengsmma.ca/">Compare with today's site</a>
+    </div>
+  </section>
+
+  <section class="opt" aria-labelledby="o2">
+    <a class="shot" href="option-2/index.html"><img src="shots/fight.jpg" alt="Option 2: black, white and red fight card style homepage" width="1280" height="800"></a>
+    <div>
+      <p class="num">Option 2</p>
+      <h2 id="o2">The look a lot of MMA gyms use</h2>
+      <p>Black, white and one strong red, with big bold headlines. It's familiar to anyone who has looked at other gyms, and it feels like a fight poster.</p>
+      <ul><li>Everything from option 1</li><li>Brighter, punchier pages that read fast on a phone</li><li>Same pages, same content, so nothing gets lost</li></ul>
+      <a class="btn" href="option-2/index.html">Open option 2 →</a>
+    </div>
+  </section>
+
+  <section class="opt" aria-labelledby="o3">
+    <a class="shot" href="option-3/index.html"><img src="shots/night.jpg" alt="Option 3: night poster style homepage, red type on black" width="1280" height="800"></a>
+    <div>
+      <p class="num">Option 3</p>
+      <h2 id="o3">Pushed further, like Nike</h2>
+      <p>The boldest option. Huge red type on black, like a night race poster, with numbered sections you can jump between and a Pan Am gold badge front and centre.</p>
+      <ul><li>Everything from option 1</li><li>"Tonight" board that shows which classes are on today</li><li>A tour of the space and its own free class page</li><li>A brand kit showing it on merch and signage</li></ul>
+      <a class="btn" href="option-3/index.html">Open option 3 →</a><a class="sub" href="option-3/brand-kit.html">See the brand kit: shirts, hoodies, signage, mugs</a>
+    </div>
+  </section>
+
+  <section class="all" aria-labelledby="all">
+    <h2 id="all">All three connect to PushPress</h2>
+    <p style="margin:0;color:var(--mute)">PushPress is the system you already use for billing. Turning these on takes your PushPress address, nothing new to buy for the first two.</p>
+    <div class="grid">
+      <div><b>Live class calendar</b><span>Your PushPress schedule shows on the site, and members book from it.</span></div>
+      <div><b>Waitlists</b><span>When a class is full, people join the waitlist and move in automatically when a spot opens.</span></div>
+      <div><b>Free trial booking</b><span>If you add PushPress Grow, "Book a free class" opens its trial calendar and follow-ups.</span></div>
+      <div><b>Same search fixes</b><span>Every option includes the behind-the-scenes Google and AI search work.</span></div>
+    </div>
+  </section>
+  <section class="all me" aria-labelledby="me" style="margin-top:0">
+    <p class="num">Who made this</p>
+    <h2 id="me">Jonathan Armstrong, product designer, here in Kingsville</h2>
+    <p style="margin:0 0 6px;color:var(--mute);max-width:68ch">I currently design AI products at Yelp. I've rebranded Hudson's Bay Company and Canada Goose, worked with Nike on brand campaigns, and was a designer on Hudson's Bay's Winter Olympic athlete line.</p>
+    <p style="margin:0 0 22px;color:var(--mute);max-width:68ch">So Seng's gets the same level of brand and product design that national sports brands get, from someone local.</p>
+    <a class="btn" href="https://jonathanpjarmstrong.com">See my work at jonathanpjarmstrong.com →</a>
+  </section>
+  <footer>These are previews. Nothing on your live site has changed. The three program card photos come from your current site and look like stock photos, so they should be swapped for real class photos.</footer>
+</div>
+</body>
+</html>
